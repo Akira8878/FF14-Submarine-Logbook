@@ -4,12 +4,12 @@
 
 ## 下載玩家版
 
-本次為玩家版更新測試。安裝完成後，開啟「程式更新」即可看到「測試更新」字樣。
+更新後第一次開啟程式會顯示「本次更新」，只列出目前版本的變更。關閉後，同一版不會再次顯示。
 
 | 平台 | 下載 | 如何選擇 |
 | --- | --- | --- |
-| Windows 10／11 x64 | [v1.6.1 安裝版 EXE](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.1/desktop/downloads/FF14-Logbook-Setup-x64.exe?raw=true) | 一般使用者建議選這個，安裝後會建立捷徑。 |
-| Windows 10／11 x64 | [v1.6.1 免安裝版 ZIP](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.1/desktop/downloads/FF14-Logbook-Portable-x64.zip?raw=true) | 完整解壓縮到可寫入的資料夾，再開啟 `Logbook.exe`。 |
+| Windows 10／11 x64 | [v1.6.2 安裝版 EXE](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.2/desktop/downloads/FF14-Logbook-Setup-x64.exe?raw=true) | 一般使用者建議選這個，安裝後會建立捷徑。 |
+| Windows 10／11 x64 | [v1.6.2 免安裝版 ZIP](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.2/desktop/downloads/FF14-Logbook-Portable-x64.zip?raw=true) | 完整解壓縮到可寫入的資料夾，再開啟 `Logbook.exe`。 |
 | Android 7.0 以上 | [Build 21 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-21/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
 
 [版本紀錄](https://github.com/Akira8878/FF14-Submarine-Logbook/releases) · [Windows SHA-256](desktop/downloads/SHA256SUMS.txt) · [Android SHA-256](android/SHA256.txt)
@@ -18,7 +18,7 @@
 
 ## 程式更新
 
-玩家版不要求輸入 GitHub Token。程式啟動及每 30 分鐘自動檢查版本，Android 限前景使用期間。更新站公開後即可直接取得更新。收到提示後可選「立即更新」或「稍後更新」。
+玩家版不要求輸入 GitHub Token。程式啟動及每 30 分鐘自動檢查版本，Android 限前景使用期間。收到提示後可選「立即更新」或「稍後更新」。
 
 - **Windows**　按底部「程式更新 → 檢查更新」。開始前請先儲存編輯，更新完成會重新啟動。旁邊的「網站更新」只檢查原網站。
 - **Android**　到「設定 → 程式更新 → 檢查」。安裝時請確認系統提示。若手機限制自動啟動，完成後請按「開啟」。
