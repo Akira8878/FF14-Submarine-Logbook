@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Windows 10／11 x64 | [v1.6.1 安裝版 EXE](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.1/desktop/downloads/FF14-Logbook-Setup-x64.exe?raw=true) | 一般使用者建議選這個，安裝後會建立捷徑。 |
 | Windows 10／11 x64 | [v1.6.1 免安裝版 ZIP](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.1/desktop/downloads/FF14-Logbook-Portable-x64.zip?raw=true) | 完整解壓縮到可寫入的資料夾，再開啟 `Logbook.exe`。 |
-| Android 7.0 以上 | [Build 20 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-20/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
+| Android 7.0 以上 | [Build 21 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-21/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
 
 [版本紀錄](https://github.com/Akira8878/FF14-Submarine-Logbook/releases) · [Windows SHA-256](desktop/downloads/SHA256SUMS.txt) · [Android SHA-256](android/SHA256.txt)
 
