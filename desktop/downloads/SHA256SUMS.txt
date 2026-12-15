@@ -1,0 +1,2 @@
+4df2d15a7abfb003e3760fff5f0f840ff9cd2ce010a7e466ffe5b91ea1c7b66c  FF14-Logbook-Portable-x64.zip
+e7248cc43d7080bdb156bab0959990a1b140164310652059bf39e908bf399ec2  FF14-Logbook-Setup-x64.exe
