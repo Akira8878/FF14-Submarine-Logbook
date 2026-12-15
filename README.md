@@ -6,11 +6,13 @@
 
 更新後第一次開啟程式會顯示「本次更新」，只列出目前版本的變更。關閉後，同一版不會再次顯示。
 
+玩家版保留原安裝位置，可與獨立開發版共存。Windows 更新日誌支援滾輪、拖曳內文與右側滑塊，從系統匣的「查看本次更新」可重讀。
+
 | 平台 | 下載 | 如何選擇 |
 | --- | --- | --- |
-| Windows 10／11 x64 | [v1.6.2 安裝版 EXE](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.2/desktop/downloads/FF14-Logbook-Setup-x64.exe?raw=true) | 一般使用者建議選這個，安裝後會建立捷徑。 |
-| Windows 10／11 x64 | [v1.6.2 免安裝版 ZIP](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.2/desktop/downloads/FF14-Logbook-Portable-x64.zip?raw=true) | 完整解壓縮到可寫入的資料夾，再開啟 `Logbook.exe`。 |
-| Android 7.0 以上 | [Build 22 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-22/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
+| Windows 10／11 x64 | [v1.6.3 安裝版 EXE](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.3/desktop/downloads/FF14-Logbook-Setup-x64.exe?raw=true) | 一般使用者建議選這個，安裝後會建立捷徑。 |
+| Windows 10／11 x64 | [v1.6.3 免安裝版 ZIP](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.3/desktop/downloads/FF14-Logbook-Portable-x64.zip?raw=true) | 完整解壓縮到可寫入的資料夾，再開啟 `Logbook.exe`。 |
+| Android 7.0 以上 | [Build 26 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-26/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
 
 [版本紀錄](https://github.com/Akira8878/FF14-Submarine-Logbook/releases) · [Windows SHA-256](desktop/downloads/SHA256SUMS.txt) · [Android SHA-256](android/SHA256.txt)
 
