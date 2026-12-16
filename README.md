@@ -12,7 +12,7 @@ Windows 更新日誌支援滾輪、拖曳內文與右側滑塊，從系統匣的
 | --- | --- | --- |
 | Windows 10／11 x64 | [v1.6.4 安裝版 EXE](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.4/desktop/downloads/FF14-Logbook-Setup-x64.exe?raw=true) | 一般使用者建議選這個，安裝後會建立捷徑。 |
 | Windows 10／11 x64 | [v1.6.4 免安裝版 ZIP](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/windows-v1.6.4/desktop/downloads/FF14-Logbook-Portable-x64.zip?raw=true) | 完整解壓縮到可寫入的資料夾，再開啟 `Logbook.exe`。 |
-| Android 7.0 以上 | [Build 29 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-29/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
+| Android 7.0 以上 | [Build 32 安裝檔 APK](https://github.com/Akira8878/FF14-Submarine-Logbook/blob/build-32/android/ff14-sub-logbook.apk?raw=true) | 在手機開啟 APK，依 Android 系統提示確認安裝。 |
 
 [版本紀錄](https://github.com/Akira8878/FF14-Submarine-Logbook/releases) · [Windows SHA-256](desktop/downloads/SHA256SUMS.txt) · [Android SHA-256](android/SHA256.txt)
 
@@ -28,11 +28,15 @@ Windows 更新日誌支援滾輪、拖曳內文與右側滑塊，從系統匣的
 ## 設定回港提醒
 
 - **Windows**　到「設定 → 回港提醒」開啟系統通知或提示音。縮小至系統匣可繼續接收提醒，完全結束程式會停止提醒。
-- **Android**　到「設定 → 回港提醒 → 回港通知設定」允許通知及精確鬧鐘。可選回港時或提前 5、10、30 分鐘提醒，也可試聽音效及發送 30 秒測試通知。
+- **Android**　到「設定 → 回港提醒 → 回港通知設定」允許通知及精確鬧鐘。可複選回港時及提前 5、10、15、30 分鐘提醒。按「立即模擬回港」可試收一則通知。要測試離開 App 後的提醒，可按「30 秒後發送測試通知」再滑掉 App。
 
 ## 資料與隱私
 
-兩版都需要連線至原網站。首次同步前請先備份有資料的日誌，並在新裝置輸入原有同步碼。知道同步碼的人可以查看和修改日誌，請勿把同步碼放在截圖或問題回報中。手機在背景時不會主動抓取新航程，跨裝置修改後請打開手機版確認同步。
+兩版都需要連線至原網站。首次同步前請先備份有資料的日誌，並在新裝置輸入原有同步碼。知道同步碼的人可以查看和修改日誌，請勿把同步碼放在截圖或問題回報中。
+
+Android 的「背景同步航程」預設關閉。電腦與手機連結同一本日誌後，開啟回港通知及背景同步並儲存，手機會使用同步碼約每 15 分鐘向原網站查詢一次，只更新本機提醒。關閉背景同步會刪除背景工作使用的同步碼副本。
+
+省電模式、離線或深度休眠可能延遲同步或通知，過時提醒會略過。需要立即同步時，請開啟手機版確認航程。若從系統設定強制停止，請重新開啟 App。
 
 若要回報問題，請附上作業系統、程式版本及重現步驟。請勿提供密碼、權杖或同步碼。
 
